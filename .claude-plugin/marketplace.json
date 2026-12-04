@@ -1,0 +1,11 @@
+{
+  "name": "brandcraft-pro",
+  "owner": { "name": "Vivek Sangeeth", "url": "https://github.com/viveksangeeth" },
+  "plugins": [
+    {
+      "name": "brandcraft-pro",
+      "source": "./",
+      "description": "Premium, on-brand posters and social creatives for any shop or business, in English or Malayalam."
+    }
+  ]
+}

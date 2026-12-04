@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<!-- Example output of the brandcraft-pro skill. "Kaapi Corner" is a fictional café. -->
+<style>
+@font-face{font-family:"Anek Malayalam";font-weight:600;src:url(fonts/anek-malayalam-malayalam-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Anek Malayalam";font-weight:800;src:url(fonts/anek-malayalam-malayalam-800-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Serif Display";font-weight:400;src:url(fonts/dm-serif-display-latin-400-normal.woff2) format("woff2")}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden}
+body{background:#f3ead8;color:#1f2a1c;font-family:"DM Serif Display",serif;position:relative}
+.grain{position:absolute;inset:0;opacity:.07;pointer-events:none}
+.leaf{position:absolute;left:50%;top:600px;transform:translate(-50%,-50%) rotate(-8deg)}
+.top{position:absolute;top:96px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:baseline;font-size:30px;letter-spacing:.04em}
+.top small{font-family:"Anek Malayalam";font-weight:600;font-size:26px;color:#5b6b4a}
+.head{position:absolute;left:96px;right:96px;bottom:250px;text-align:center}
+.ml{font-family:"Anek Malayalam";font-weight:800;font-size:104px;line-height:1.1;white-space:nowrap;color:#1f3d1a}
+.en{font-size:46px;margin-top:14px;color:#7a4b14}
+.foot{position:absolute;left:96px;right:96px;bottom:96px;display:flex;justify-content:space-between;font-size:28px;border-top:2px solid #1f2a1c;padding-top:22px}
+</style>
+</head>
+<body>
+<svg class="grain" width="1080" height="1350"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+
+<div class="top"><span>Kaapi Corner</span><small>തൃശ്ശൂർ</small></div>
+
+<!-- Concept: a banana-leaf sadya where the "meal" is a single cup of filter coffee -->
+<svg class="leaf" width="900" height="520" viewBox="0 0 900 520">
+  <path d="M30 300 C 160 90, 520 40, 880 120 C 820 330, 470 500, 60 420 Z" fill="#3f7a2e"/>
+  <path d="M40 360 C 300 250, 600 170, 875 125" stroke="#9cc47f" stroke-width="5" fill="none"/>
+  <g stroke="#2f6222" stroke-width="2" fill="none" opacity=".7">
+    <path d="M150 330 C 170 250, 200 190, 230 150"/><path d="M260 300 C 285 230, 320 160, 350 110"/>
+    <path d="M380 265 C 410 200, 440 140, 470 90"/><path d="M500 230 C 530 175, 560 125, 590 85"/>
+    <path d="M620 200 C 650 160, 680 120, 710 95"/><path d="M190 345 C 230 380, 270 410, 300 440"/>
+    <path d="M320 315 C 360 360, 400 400, 430 440"/><path d="M460 280 C 500 330, 540 370, 570 405"/>
+    <path d="M600 240 C 640 290, 680 320, 715 350"/>
+  </g>
+  <!-- cup and saucer, top view -->
+  <ellipse cx="470" cy="270" rx="120" ry="104" fill="#efe6d2"/>
+  <ellipse cx="470" cy="270" rx="70" ry="61" fill="#d9ccb0"/>
+  <ellipse cx="470" cy="270" rx="56" ry="48" fill="#6b3f1d"/>
+  <ellipse cx="455" cy="258" rx="20" ry="11" fill="#9a6337" opacity=".7"/>
+  <path d="M538 252 q 34 4 32 22 q -2 18 -34 16" stroke="#d9ccb0" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- three small sides, like a sadya -->
+  <circle cx="250" cy="300" r="26" fill="#e3a72f"/><circle cx="330" cy="355" r="20" fill="#c0392b"/><circle cx="640" cy="215" r="22" fill="#f4efe2"/>
+</svg>
+
+<div class="head">
+  <div class="ml">ഓണാശംസകൾ</div>
+  <div class="en">A sadya, one cup at a time.</div>
+</div>
+
+<div class="foot"><span>Happy Onam</span><span>from all of us at Kaapi Corner</span></div>
+</body>
+</html>

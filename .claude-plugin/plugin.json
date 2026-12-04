@@ -1,0 +1,10 @@
+{
+  "name": "brandcraft-pro",
+  "description": "Premium, on-brand posters and social creatives for any shop or business, in English or Malayalam: brief, research, 10 ideas, 3 concepts, your pick, tested full-size kit.",
+  "version": "1.0.0",
+  "author": { "name": "Vivek Sangeeth", "url": "https://github.com/viveksangeeth" },
+  "homepage": "https://github.com/viveksangeeth/brandcraft-pro",
+  "repository": "https://github.com/viveksangeeth/brandcraft-pro",
+  "license": "MIT",
+  "keywords": ["poster", "design", "malayalam", "kerala", "social-media", "festival", "onam", "small-business", "claude-skill"]
+}

@@ -1,0 +1,40 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Check SKILL.md front matter
+        run: |
+          head -1 skills/brandcraft-pro/SKILL.md | grep -q '^---$'
+          grep -q '^name: ' skills/brandcraft-pro/SKILL.md
+          grep -q '^description: ' skills/brandcraft-pro/SKILL.md
+      - name: Check plugin manifests are valid JSON
+        run: |
+          python -m json.tool .claude-plugin/plugin.json > /dev/null
+          python -m json.tool .claude-plugin/marketplace.json > /dev/null
+      - name: Render every example and run QA
+        run: |
+          mkdir -p out
+          for d in examples/*/; do
+            n=$(basename "$d")
+            python skills/brandcraft-pro/scripts/render_poster.py "$d/poster.html" "out/$n.png" 1080 1350
+            python skills/brandcraft-pro/scripts/qa_poster.py "out/$n.png" "out/${n}_qa.png"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rendered-examples
+          path: out/
