@@ -3,28 +3,29 @@
 <link rel="stylesheet" href="../examples/fonts/fonts.css">
 <style>
 html,body{margin:0;width:1280px;height:640px;overflow:hidden}
-body{background:#100c0a;color:#f6efe6;position:relative;font-family:"Inter Tight",sans-serif}
-.bg{position:absolute;inset:0;background:radial-gradient(900px 600px at 85% 60%,rgba(255,75,31,.35),transparent 60%),radial-gradient(700px 500px at 60% 0%,rgba(181,23,158,.28),transparent 60%)}
+body{background:#d6ccb8;color:#1b1916;position:relative;font-family:"Inter Tight",sans-serif}
+.bg{display:none}
 .t{position:absolute;left:72px;top:96px;width:520px}
-.k{font-family:"JetBrains Mono";font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:#ffb38a}
+.k{font-family:"JetBrains Mono";font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:#d2301e}
 h1{margin:18px 0 0;font-family:"Instrument Serif";font-weight:400;font-size:104px;line-height:.9;letter-spacing:-2px}
-h1 em{color:#ffd36e}
-p{margin:26px 0 0;font-size:24px;line-height:1.4;color:#d9cfc6}
-p b{font-family:"Noto Sans Malayalam";font-weight:900;color:#ffd36e}
+h1 em{color:#d2301e}
+p{margin:26px 0 0;font-size:24px;line-height:1.4;color:#3d3832}
+p b{font-family:"Noto Sans Malayalam";font-weight:900;color:#1f7a4a}
 .chips{position:absolute;left:72px;bottom:72px;display:flex;gap:10px;font-family:"JetBrains Mono";font-size:14px;letter-spacing:.08em;text-transform:uppercase}
-.chips span{border:1px solid rgba(246,239,230,.3);border-radius:99px;padding:8px 14px}
-.p{position:absolute;width:256px;height:320px;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08)}
+.chips span{border:1.5px solid #1b1916;border-radius:99px;padding:8px 14px}
+.p{position:absolute;width:256px;height:320px;border-radius:10px;overflow:hidden;border-radius:2px;box-shadow:0 1px 0 rgba(0,0,0,.08),0 26px 40px -16px rgba(60,40,20,.45)}
 .p img{width:100%;height:100%;display:block}
 </style></head><body>
 <div class="bg"></div>
 <div class="t">
   <div class="k">Claude skill · open source</div>
   <h1>BrandCraft <em>Pro</em></h1>
-  <p>Posters that look designed, not generated. For any shop or business, in English and <b>മലയാളം</b>.</p>
+  <p>Posters that look designed by a studio, not generated. For any shop or business, in English and <b>മലയാളം</b>.</p>
 </div>
 <div class="chips"><span>Brief</span><span>10 ideas</span><span>3 concepts</span><span>Self-tested</span><span>Full kit</span></div>
 <div class="p" style="left:640px;top:200px;transform:rotate(-9deg)"><img src="../examples/hiring-barista/poster.png"></div>
 <div class="p" style="left:990px;top:220px;transform:rotate(8deg)"><img src="../examples/salon-offer/poster.png"></div>
 <div class="p" style="left:860px;top:-40px;transform:rotate(5deg)"><img src="../examples/diwali-silks/poster.png"></div>
 <div class="p" style="left:770px;top:150px;transform:rotate(-2deg);width:300px;height:375px"><img src="../examples/onam-cafe/poster.png"></div>
+<svg style="position:absolute;inset:0;mix-blend-mode:multiply;opacity:.5;pointer-events:none" width="1280" height="640"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .40  0 0 0 0 .32  0 0 0 -1.1 .9"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
 </body></html>

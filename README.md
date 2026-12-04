@@ -18,23 +18,23 @@
 
 ## Made with BrandCraft Pro
 
-Every poster below came out of the skill's workflow: HTML and SVG rendered with Playwright, so every word, price and logo is exact. Click any poster to see its source.
+Every poster below came out of the skill's workflow and is designed to feel like studio print work: real type craft, restrained inks, paper texture. They're HTML and SVG rendered with Playwright, so every word, price and logo is exact. Click any poster to see its source.
 
 <table>
   <tr>
-    <td width="50%"><a href="examples/onam-cafe/poster.html"><img src="examples/onam-cafe/poster.png" alt="Onam greeting for a café: a huge ഓണം over a setting sun, a steel filter-coffee tumbler sitting on a banana leaf like a sadya"></a></td>
-    <td width="50%"><a href="examples/salon-offer/poster.html"><img src="examples/salon-offer/poster.png" alt="Salon offer: a magazine-cover 20% in serif type over a pink glow, with a flowing hair strand drawn through the numbers"></a></td>
+    <td width="50%"><a href="examples/onam-cafe/poster.html"><img src="examples/onam-cafe/poster.png" alt="Onam greeting for a café, printed in two inks on cream stock: ഓണം over a halftone sun, a line-drawn coffee tumbler and a gold kasavu border"></a></td>
+    <td width="50%"><a href="examples/salon-offer/poster.html"><img src="examples/salon-offer/poster.png" alt="Salon offer as an editorial page: a huge cropped serif 20% with a red overprint and a side column of details"></a></td>
   </tr>
   <tr>
-    <td><b>Festival greeting</b> · Malayalam + English<br><sub>“A whole sadya, one tumbler at a time.” The café's coffee becomes the feast.</sub></td>
-    <td><b>Offer</b> · English<br><sub>The verified offer is the hero. No starbursts, no fake urgency.</sub></td>
+    <td><b>Festival greeting</b> · Malayalam + English<br><sub>Two-ink print look: a halftone sun, a kasavu border and one line-drawn tumbler.</sub></td>
+    <td><b>Offer</b> · English<br><sub>An editorial page. The verified offer is the hero, with one red ink for accents.</sub></td>
   </tr>
   <tr>
-    <td><a href="examples/diwali-silks/poster.html"><img src="examples/diwali-silks/poster.png" alt="Diwali greeting for a silk shop: ദീപാവലി ആശംസകൾ above an arch of saree-coloured silk bands with zari stitching"></a></td>
+    <td><a href="examples/diwali-silks/poster.html"><img src="examples/diwali-silks/poster.png" alt="Diwali greeting for a silk shop: ദീപാവലി ആശംസകൾ in rani pink above an arch of pink and gold silk borders"></a></td>
     <td><a href="examples/hiring-barista/poster.html"><img src="examples/hiring-barista/poster.png" alt="Café hiring ad: WE'RE HIRING TWO in heavy black type on orange, with the job details on a café order ticket"></a></td>
   </tr>
   <tr>
-    <td><b>Festival greeting</b> · Malayalam + English<br><sub>No lamps, no fireworks. The light is woven from silk borders.</sub></td>
+    <td><b>Festival greeting</b> · Malayalam + English<br><sub>No lamps, no fireworks. Pink and gold silk borders overprint into an arch.</sub></td>
     <td><b>Hiring</b> · English<br><sub>Information first: the job ad is a café order ticket.</sub></td>
   </tr>
 </table>
