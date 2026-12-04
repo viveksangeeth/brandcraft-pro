@@ -6,7 +6,7 @@
   <a href="https://github.com/viveksangeeth/brandcraft-pro/actions/workflows/check.yml"><img src="https://github.com/viveksangeeth/brandcraft-pro/actions/workflows/check.yml/badge.svg" alt="check"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111?style=flat" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/Claude-skill-d97757?style=flat" alt="Claude skill">
-  <img src="https://img.shields.io/badge/%E0%B4%AE%E0%B4%B2%E0%B4%AF%E0%B4%BE%E0%B4%B3%E0%B4%82-supported-f5c542?style=flat" alt="Malayalam supported">
+  <img src="https://img.shields.io/badge/Malayalam-supported-f5c542?style=flat" alt="Malayalam supported">
 </p>
 
 <p align="center">
