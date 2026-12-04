@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- brandcraft-pro example. "Kaapi Corner" is a fictional café.
+     Concept "Order ticket": the job ad is a café order docket, information first, set in a Swiss grid. -->
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden}
+body{background:#ff4b1f;color:#140c08;position:relative;font-family:"Inter Tight",sans-serif}
+.head{position:absolute;left:72px;top:60px;font-weight:900;font-size:272px;line-height:.8;letter-spacing:-16px;text-transform:uppercase}
+.ticket{position:absolute;right:72px;bottom:72px;width:500px;background:#fff8ec;padding:44px 44px 36px;
+  font-family:"JetBrains Mono";font-size:23px;line-height:1.55;box-shadow:18px 18px 0 #140c08;transform:rotate(-3deg)}
+.ticket:before,.ticket:after{content:"";position:absolute;left:0;right:0;height:16px;
+  background:radial-gradient(circle at 8px 0,#ff4b1f 7px,transparent 7.5px) 0 0/16px 16px repeat-x}
+.ticket:before{top:-8px;transform:rotate(180deg)}
+.ticket:after{bottom:-8px}
+.ticket h3{margin:0 0 10px;font-size:24px;letter-spacing:.2em}
+.row{display:flex;justify-content:space-between;border-bottom:2px dashed #140c08;padding:10px 0}
+.row:last-of-type{border:0}
+.tot{margin-top:14px;padding:16px 0 0;border-top:4px solid #140c08;font-weight:700;display:flex;justify-content:space-between;font-size:26px}
+.small{font-size:17px;opacity:.7;margin-top:14px;letter-spacing:.06em}
+.cup{position:absolute;left:72px;bottom:72px}
+.brand{position:absolute;left:72px;bottom:430px;font-family:"Instrument Serif";font-size:58px;line-height:1}
+.brand i{display:block;font-size:30px;font-family:"JetBrains Mono";font-style:normal;letter-spacing:.18em;text-transform:uppercase;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="head">We're<br>hiring<br>two.</div>
+<div class="brand">Kaapi Corner<i>Thrissur</i></div>
+<svg class="cup" width="330" height="330" viewBox="0 0 330 330">
+  <path d="M60 110 H250 L232 300 H78 Z" fill="#140c08"/>
+  <path d="M250 150 q60 0 56 50 q-4 46 -66 44" stroke="#140c08" stroke-width="22" fill="none"/>
+  <path d="M120 80 q-20 -30 0 -55 q20 -25 0 -50" stroke="#140c08" stroke-width="10" fill="none" stroke-linecap="round" transform="translate(0,30)"/>
+  <path d="M175 80 q-20 -30 0 -55 q20 -25 0 -50" stroke="#140c08" stroke-width="10" fill="none" stroke-linecap="round" transform="translate(0,30)"/>
+  <rect x="96" y="180" width="118" height="54" fill="#ff4b1f"/>
+  <text x="155" y="217" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="34" fill="#140c08">×2</text>
+</svg>
+<div class="ticket">
+  <h3>ORDER #002 · KITCHEN</h3>
+  <div class="row"><span>2 × Barista</span><span>Full time</span></div>
+  <div class="row"><span>Experience</span><span>1 yr+</span></div>
+  <div class="row"><span>Bonus skill</span><span>Latte art</span></div>
+  <div class="row"><span>Shift</span><span>7 am – 3 pm</span></div>
+  <div class="tot"><span>APPLY</span><span>DM @kaapicorner</span></div>
+  <div class="small">Thank you. Come again.</div>
+</div>
+</body>
+</html>

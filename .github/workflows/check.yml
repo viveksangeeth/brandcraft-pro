@@ -29,8 +29,8 @@ jobs:
       - name: Render every example and run QA
         run: |
           mkdir -p out
-          for d in examples/*/; do
-            n=$(basename "$d")
+          for f in examples/*/poster.html; do
+            d=$(dirname "$f"); n=$(basename "$d")
             python skills/brandcraft-pro/scripts/render_poster.py "$d/poster.html" "out/$n.png" 1080 1350
             python skills/brandcraft-pro/scripts/qa_poster.py "out/$n.png" "out/${n}_qa.png"
           done

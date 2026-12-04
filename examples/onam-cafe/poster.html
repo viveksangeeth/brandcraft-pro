@@ -2,54 +2,73 @@
 <html lang="ml">
 <head>
 <meta charset="utf-8">
-<!-- Example output of the brandcraft-pro skill. "Kaapi Corner" is a fictional café. -->
+<!-- brandcraft-pro example. "Kaapi Corner" is a fictional café.
+     Concept "Sadya in a tumbler": the Onam feast's banana leaf and a filter-coffee davara, seen from above,
+     with ഓണം so big it becomes the architecture of the poster. -->
+<link rel="stylesheet" href="../fonts/fonts.css">
 <style>
-@font-face{font-family:"Anek Malayalam";font-weight:600;src:url(fonts/anek-malayalam-malayalam-600-normal.woff2) format("woff2")}
-@font-face{font-family:"Anek Malayalam";font-weight:800;src:url(fonts/anek-malayalam-malayalam-800-normal.woff2) format("woff2")}
-@font-face{font-family:"DM Serif Display";font-weight:400;src:url(fonts/dm-serif-display-latin-400-normal.woff2) format("woff2")}
 html,body{margin:0;width:1080px;height:1350px;overflow:hidden}
-body{background:#f3ead8;color:#1f2a1c;font-family:"DM Serif Display",serif;position:relative}
-.grain{position:absolute;inset:0;opacity:.07;pointer-events:none}
-.leaf{position:absolute;left:50%;top:600px;transform:translate(-50%,-50%) rotate(-8deg)}
-.top{position:absolute;top:96px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:baseline;font-size:30px;letter-spacing:.04em}
-.top small{font-family:"Anek Malayalam";font-weight:600;font-size:26px;color:#5b6b4a}
-.head{position:absolute;left:96px;right:96px;bottom:250px;text-align:center}
-.ml{font-family:"Anek Malayalam";font-weight:800;font-size:104px;line-height:1.1;white-space:nowrap;color:#1f3d1a}
-.en{font-size:46px;margin-top:14px;color:#7a4b14}
-.foot{position:absolute;left:96px;right:96px;bottom:96px;display:flex;justify-content:space-between;font-size:28px;border-top:2px solid #1f2a1c;padding-top:22px}
+body{background:#0c3b22;position:relative;font-family:"Bricolage Grotesque",sans-serif;color:#fff6e3}
+.sun{position:absolute;width:1500px;height:1500px;left:-210px;top:-640px;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,#f7a21b 0 30%,#ee8a1c 30% 40%,#d9661c 40% 48%,#b84d1a 48% 52%,transparent 52.2%)}
+.rays{position:absolute;left:540px;top:110px;width:0;height:0}
+.rays i{position:absolute;left:-3px;top:0;width:6px;height:900px;background:#ffcf4a;opacity:.13;transform-origin:3px 0}
+.big{position:absolute;left:0;right:0;top:380px;text-align:center;font-family:"Anek Malayalam";font-weight:800;
+  font-size:300px;line-height:1;letter-spacing:-2px;color:#fff3d6;text-shadow:0 14px 0 rgba(6,33,15,.35)}
+.leaf{position:absolute;left:-60px;top:690px}
+.tumbler{overflow:visible;position:absolute;left:540px;top:910px;transform:translate(-50%,-50%)}
+.kicker{position:absolute;top:70px;left:80px;right:80px;display:flex;justify-content:space-between;
+  font-family:"JetBrains Mono";font-weight:700;font-size:22px;letter-spacing:.18em;text-transform:uppercase;color:#3a1606}
+.greet{position:absolute;left:80px;right:80px;bottom:140px;display:flex;justify-content:space-between;align-items:flex-end}
+.greet .ml{font-family:"Anek Malayalam";font-weight:800;font-size:76px;line-height:1;color:#ffcf4a}
+.greet .en{font-family:"Instrument Serif";font-style:italic;font-size:36px;line-height:1.05;text-align:right;color:#fff6e3}
+.foot{position:absolute;left:80px;right:80px;bottom:70px;display:flex;justify-content:space-between;
+  font-family:"JetBrains Mono";font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:#9fd3a6;
+  border-top:2px solid #2f6b45;padding-top:20px}
+.grain{position:absolute;inset:0;opacity:.09;mix-blend-mode:overlay}
 </style>
 </head>
 <body>
-<svg class="grain" width="1080" height="1350"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+<div class="sun"></div>
+<div class="kicker"><span>Kaapi Corner</span><span>Onam 2026</span></div>
+<div class="big">ഓണം</div>
 
-<div class="top"><span>Kaapi Corner</span><small>തൃശ്ശൂർ</small></div>
-
-<!-- Concept: a banana-leaf sadya where the "meal" is a single cup of filter coffee -->
-<svg class="leaf" width="900" height="520" viewBox="0 0 900 520">
-  <path d="M30 300 C 160 90, 520 40, 880 120 C 820 330, 470 500, 60 420 Z" fill="#3f7a2e"/>
-  <path d="M40 360 C 300 250, 600 170, 875 125" stroke="#9cc47f" stroke-width="5" fill="none"/>
-  <g stroke="#2f6222" stroke-width="2" fill="none" opacity=".7">
-    <path d="M150 330 C 170 250, 200 190, 230 150"/><path d="M260 300 C 285 230, 320 160, 350 110"/>
-    <path d="M380 265 C 410 200, 440 140, 470 90"/><path d="M500 230 C 530 175, 560 125, 590 85"/>
-    <path d="M620 200 C 650 160, 680 120, 710 95"/><path d="M190 345 C 230 380, 270 410, 300 440"/>
-    <path d="M320 315 C 360 360, 400 400, 430 440"/><path d="M460 280 C 500 330, 540 370, 570 405"/>
-    <path d="M600 240 C 640 290, 680 320, 715 350"/>
+<!-- banana leaf, full bleed -->
+<svg class="leaf" width="1200" height="430" viewBox="0 0 1200 430">
+  <defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fae3d"/><stop offset="1" stop-color="#2f7d2c"/></linearGradient></defs>
+  <path d="M0 120 C 300 40, 800 20, 1200 70 L1200 360 C 800 420, 300 410, 0 330 Z" fill="url(#lg)"/>
+  <path d="M0 225 C 400 200, 800 195, 1200 215" stroke="#b6e07c" stroke-width="7" fill="none"/>
+  <g stroke="#2a6e27" stroke-width="2.5" opacity=".55">
+    <path d="M60 222 L 40 110"/><path d="M160 220 L 145 90"/><path d="M260 218 L 250 75"/><path d="M360 214 L 352 62"/><path d="M460 211 L 456 55"/><path d="M560 208 L 560 50"/><path d="M660 206 L 664 48"/><path d="M760 206 L 768 50"/><path d="M860 207 L 872 55"/><path d="M960 209 L 976 60"/><path d="M1060 211 L 1080 66"/><path d="M1160 214 L 1180 72"/>
+    <path d="M60 228 L 40 340"/><path d="M160 226 L 145 360"/><path d="M260 224 L 250 375"/><path d="M360 220 L 352 388"/><path d="M460 217 L 456 396"/><path d="M560 214 L 560 400"/><path d="M660 212 L 664 400"/><path d="M760 212 L 768 398"/><path d="M860 213 L 872 394"/><path d="M960 215 L 976 388"/><path d="M1060 217 L 1080 380"/><path d="M1160 220 L 1180 372"/>
   </g>
-  <!-- cup and saucer, top view -->
-  <ellipse cx="470" cy="270" rx="120" ry="104" fill="#efe6d2"/>
-  <ellipse cx="470" cy="270" rx="70" ry="61" fill="#d9ccb0"/>
-  <ellipse cx="470" cy="270" rx="56" ry="48" fill="#6b3f1d"/>
-  <ellipse cx="455" cy="258" rx="20" ry="11" fill="#9a6337" opacity=".7"/>
-  <path d="M538 252 q 34 4 32 22 q -2 18 -34 16" stroke="#d9ccb0" stroke-width="12" fill="none" stroke-linecap="round"/>
-  <!-- three small sides, like a sadya -->
-  <circle cx="250" cy="300" r="26" fill="#e3a72f"/><circle cx="330" cy="355" r="20" fill="#c0392b"/><circle cx="640" cy="215" r="22" fill="#f4efe2"/>
+  <!-- sadya sides: payasam, pickle, banana chips, rice -->
+  <circle cx="190" cy="170" r="44" fill="#f4e2b8"/><circle cx="190" cy="170" r="30" fill="#c98b3c"/>
+  <circle cx="320" cy="300" r="34" fill="#c4361d"/><circle cx="312" cy="292" r="10" fill="#e4683f"/>
+  <g fill="#f3c03a"><circle cx="860" cy="150" r="20"/><circle cx="895" cy="165" r="20"/><circle cx="872" cy="185" r="20"/><circle cx="905" cy="135" r="18"/></g>
+  <ellipse cx="1000" cy="290" rx="70" ry="50" fill="#fbf6ea"/>
 </svg>
 
-<div class="head">
-  <div class="ml">ഓണാശംസകൾ</div>
-  <div class="en">A sadya, one cup at a time.</div>
-</div>
+<!-- steel tumbler + davara, top view -->
+<svg class="tumbler" width="360" height="360" viewBox="0 0 360 360">
+  <defs>
+    <radialGradient id="steel" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#c9ced3"/><stop offset="1" stop-color="#7c858d"/></radialGradient>
+    <radialGradient id="kaapi" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#d79a5c"/><stop offset=".55" stop-color="#9a5a2a"/><stop offset="1" stop-color="#5a2f14"/></radialGradient>
+    <filter id="sh" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#06210f" flood-opacity=".55"/></filter>
+  </defs>
+  <circle cx="180" cy="180" r="165" fill="url(#steel)" filter="url(#sh)"/>
+  <circle cx="180" cy="180" r="138" fill="none" stroke="#9aa2a9" stroke-width="3"/>
+  <circle cx="180" cy="180" r="100" fill="url(#steel)"/>
+  <circle cx="180" cy="180" r="84" fill="url(#kaapi)"/>
+  <ellipse cx="160" cy="160" rx="34" ry="18" fill="#f0d2a8" opacity=".55"/>
+  <circle cx="205" cy="200" r="6" fill="#f0d2a8" opacity=".5"/>
+</svg>
 
-<div class="foot"><span>Happy Onam</span><span>from all of us at Kaapi Corner</span></div>
+<div class="greet">
+  <div class="ml">ഓണാശംസകൾ</div>
+  <div class="en">A whole sadya,<br>one tumbler at a time.</div>
+</div>
+<div class="foot"><span>Kaapi Corner · Thrissur</span><span>Happy Onam</span></div>
+<svg class="grain" width="1080" height="1350"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
 </body>
 </html>

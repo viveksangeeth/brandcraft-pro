@@ -7,7 +7,7 @@ Thanks for helping make better posters for small businesses. You don't need to w
 - **Festival guides**: respectful motifs, colours and greetings for a festival (Vishu, Eid, Christmas, Pongal, Diwali, Durga Puja…), and the clichés to avoid.
 - **Industry cliché lists**: what tired poster tropes to avoid for bakeries, salons, clinics, gyms, textile shops, real estate…
 - **New languages**: Tamil, Hindi, Kannada, Arabic or others. Suggest fonts that are free to use and note shaping gotchas.
-- **Example posters**: add a folder under `examples/` with `poster.html`, the rendered `poster.png`, and any fonts with their license. Use a fictional business.
+- **Example posters**: add a folder under `examples/` with `poster.html` and the rendered `poster.png`. Load fonts with `<link rel="stylesheet" href="../fonts/fonts.css">`; add any new open-license font to `examples/fonts/` with its license. Use a fictional business.
 - **Script improvements**: better QA overlays, batch rendering, contrast checks.
 - **Bug reports**: a prompt plus what went wrong (wrong text, broken Malayalam, cropped logo…).
 
